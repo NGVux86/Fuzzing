@@ -1,0 +1,32 @@
+1. Công cụ Fuzzing
+1.1. Yêu cầu hệ thống 
+	Hệ điều hành: Linux, macOS,hoặc Windows.
+	Python: Phiên bản 3.11 trở lên.
+	Công cụ bổ sung:
+		pip: Trình quản lý gói Python.
+        venv: Mô-đun tạo môi trường ảo độc lập của Python.
+		git: Để sao chép mã nguồn từ repository.
+1.2. Cài đặt công cụ
+      Bước 1: Sao chép mã nguồn
+	Sử dụng lệnh git để sao chép mã nguồn của dự án từ repository: 
+    git clone https://github.com/dongydpl/ToolFuzzing002.git
+
+      Bước 2: Tạo và kích hoạt môi trường ảo
+    Khởi tạo môi trường ảo venv để cô lập các thư viện của dự án, tránh xung đột với các gói hệ thống:
+    # Trên Windows:
+    python -m venv fuzz_venv
+    fuzz_venv\Scripts\activate
+    # Trên Linux / macOS:
+    python3 -m venv fuzz_venv
+    source fuzz_venv/bin/activate
+
+      Bước 3: Cài đặt các phụ thuộc
+	Cài đặt các gói cần thiết được liệt kê trong tệp thu_vien.txt 
+    pip install -r thu_vien.txt
+    Sau đó tải nhân trình duyệt Chromium phục vụ module thu thập endpoint:
+    playwright install chromium
+
+      Bước 4: Kiểm tra cài đặt
+	Sau khi cài đặt, kiểm tra xem công cụ hoạt động chưa bằng cách chạy lệnh sau: 
+    python gui_app.py
+
