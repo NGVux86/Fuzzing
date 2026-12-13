@@ -9,7 +9,7 @@
 1.2. Cài đặt công cụ
       Bước 1: Sao chép mã nguồn
 	Sử dụng lệnh git để sao chép mã nguồn của dự án từ repository: 
-    git clone https://github.com/dongydpl/ToolFuzzing002.git
+    git clone https://github.com/NGVux86/Fuzzing.git
 
       Bước 2: Tạo và kích hoạt môi trường ảo
     Khởi tạo môi trường ảo venv để cô lập các thư viện của dự án, tránh xung đột với các gói hệ thống:
